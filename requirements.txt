@@ -1,0 +1,17 @@
+# === 数据层 ===
+tushare>=1.4.0
+akshare>=1.15.0
+pandas>=2.2.0
+numpy>=1.26.0
+polars>=0.20.0
+pyarrow>=17.0.0
+
+# === 配置 + 日志 ===
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+loguru>=0.7.0
+python-dotenv>=1.0.0
+
+# === 工具 ===
+tqdm>=4.66.0
+tenacity>=9.0.0
